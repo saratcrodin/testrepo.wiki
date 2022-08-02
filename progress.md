@@ -239,7 +239,7 @@ td
 
 <body link="#0563C1" vlink="#954F72">
 
-No | Item | Description/Comments | Status | Misc   Info
+No | Item | Description/Comments | Status | Misc   Info |
 1 | AKAZE   vs ORB | Make   a strong case for motivation as to why AKAZE was chosen | Done |  
 2 | ORB   SLAM 3 implementation overall underatanding | Understand   the code, modules, etc. | In   Progress |  
 
