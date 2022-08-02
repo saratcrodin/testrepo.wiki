@@ -1,3 +1,7 @@
+@settings {
+  font-size: 10;
+}
+
 26-7-2022
 --
 <html xmlns:v="urn:schemas-microsoft-com:vml"
