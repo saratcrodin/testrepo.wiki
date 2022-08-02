@@ -127,7 +127,6 @@ No | Item | Description/Comments | Status | Misc Info
 2-8-2022
 --
 
-
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -141,8 +140,6 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/Sarat/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/Sarat/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-
-
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -180,17 +177,6 @@ td
 .xl65
 	{white-space:normal;}
 .xl66
-	{font-size:6.0pt;
-	font-weight:700;
-	text-align:center;
-	border-top:none;
-	border-right:none;
-	border-bottom:.5pt solid windowtext;
-	border-left:none;
-	background:#D0CECE;
-	mso-pattern:black none;
-	white-space:normal;}
-.xl67
 	{color:black;
 	font-size:6.0pt;
 	vertical-align:middle;
@@ -198,10 +184,16 @@ td
 	background:#B4C6E7;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl68
+.xl67
 	{color:black;
 	font-size:6.0pt;
 	text-align:right;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl68
+	{color:black;
+	font-size:6.0pt;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
@@ -210,16 +202,10 @@ td
 	font-size:6.0pt;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
-	white-space:normal;}
-.xl70
-	{color:black;
-	font-size:6.0pt;
-	vertical-align:middle;
-	border:.5pt solid windowtext;
 	background:#C6E0B4;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl71
+.xl70
 	{color:black;
 	font-size:6.0pt;
 	vertical-align:middle;
@@ -227,19 +213,21 @@ td
 	background:#FFE699;
 	mso-pattern:black none;
 	white-space:normal;}
-.xl72
+.xl71
 	{color:windowtext;
 	font-size:6.0pt;
 	vertical-align:middle;
 	border:.5pt solid windowtext;
 	white-space:normal;}
 -->
-
 </head>
 
 <body link="#0563C1" vlink="#954F72">
 
-No | Item | Description/Comments | Status | Misc   Info |
+
+
+No | Item | Description/Comments | Status | Misc Info
+-- | -- | -- | -- | --
 1 | AKAZE   vs ORB | Make   a strong case for motivation as to why AKAZE was chosen | Done |  
 2 | ORB   SLAM 3 implementation overall underatanding | Understand   the code, modules, etc. | In   Progress |  
 
@@ -248,3 +236,4 @@ No | Item | Description/Comments | Status | Misc   Info |
 </body>
 
 </html>
+
