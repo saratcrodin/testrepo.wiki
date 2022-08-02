@@ -131,12 +131,6 @@ No | Item | Description/Comments | Status | Misc   Info
 3 | ORB   SLAM 3 implementation overall underatanding | Understand   the code, modules, etc. | In   Progress | -No documentation explaining internals     -tried to reverse engineer the executable, proved too   difficult.dropped     -tried to generate doxygen control flow graphs, but insufficient     -must try updating comments and then generating graphs
 4 | AKAZE   vs ORB | Make   a strong case for motivation as to why AKAZE was chosen | Pending |  
 
-2-8-2022
---
-No | Item | Description/Comments | Status | Misc   Info
-1 | AKAZE   vs ORB | Make   a strong case for motivation as to why AKAZE was chosen | Done |  
-2 | ORB   SLAM 3 implementation overall underatanding | Understand   the code, modules, etc. | In   Progress |  
-
 
 
 </body>
